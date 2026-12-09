@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f2f2f2;
+    font-size: small;
+    color: #000000;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #2a492a;
+    color: #b93381;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0;
+}
+
+nav a {
+    color: #ce0303;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.bloemen {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.kaart {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.kaart:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.kaart img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.kaart h3 {
+    margin: 10px 0 5px;
+}
+
+.prijs {
+    margin: 0;
+    font-weight: bold;
+    color: #c0392b;
+}
+
+
+.footer {
+    background-color: #f2f2f2;
+    color:#858484;
+   padding: 0 60px;
+}
